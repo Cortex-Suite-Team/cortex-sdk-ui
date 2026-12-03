@@ -2,7 +2,7 @@
   "name": "@cortex-suite/sdk-ui",
   "version": "0.1.1",
   "description": "Cortex SDK UI — headless chat and escalation controller layer",
-  "license": "MIT",
+  "license": "Elastic-2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Cortex-Suite-Team/cortex-sdk-ui.git"
